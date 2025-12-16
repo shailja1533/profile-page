@@ -1,0 +1,363 @@
+*{
+    padding: 0PX;
+    margin: 0PX;
+  
+    box-sizing: border-box;
+    font-family:"Poppins", sans-serif;
+}
+body{background-color:#070F2B ;
+    color:#ededed;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
+}
+/*         navbar    */
+.header{
+   
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 20px 10px;
+    
+    color: bisque;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    background-color:#1B1A55;
+    position: fixed;
+}
+.logo{
+    font-size: 25px;
+    color: rgb(244, 242, 241);
+    text-decoration: none;
+    font-weight: 600;
+}
+.logo span{
+    color: #535C91;
+    font-size: 35px;
+    font-weight: 900;
+}
+.NAVBAR a{
+    font-size: 19px;
+    color: #fcf9f9;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 35px;
+    transition: .3s;
+    Height:350px;
+}
+.NAVBAR a:hover,
+.NAVBAR a.first
+{
+    color: #535C91;
+}
+/*         home    */
+.section{
+    display: flex;
+    padding:100px;
+    /* height: 100vh; */
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+   
+    
+}
+.SECTION1{
+    display: flex;
+    padding: 10%;
+    justify-content: space-around;
+}
+
+.colunmss{
+    flex-basis: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.name{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+max-width: 700px;
+}
+.name h1{
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+.shailja{
+    color: #535C91;
+}
+.name h3{
+    font-size: 30px;
+    color: white;
+    font-weight: 700;
+}
+#element{
+color: #A1C2BD;
+}
+.name p{
+    font-size: 16px;
+    margin: 20px 0px 40px;
+}
+.btn{
+    width: 345px;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    margin: 30% 30% 10% 30%;
+    
+}
+.btn a{
+    position: relative;
+    display: inline-flex;
+    font-size: 19px;
+    width: 150px;
+    height: 100%;
+    background-color: #535C91;
+    border: 2px solid #535C91;
+    border-radius: 8px;
+    text-decoration: none;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #070F2B;
+    z-index: 1;
+    
+    
+}
+.btn a:nth-child(2){
+    background-color: transparent;
+    color: #535C91;
+}
+.btn a:nth-child(2):hover{
+    color: #070F2B;
+}
+.btn a:nth-child(1):hover{
+    color:#535C91 ;
+}
+
+
+.btn a:nth-child(2)::before{
+    background-color: #535C91;
+}
+.btn a::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: #070F2B;
+    z-index: -1;
+    transition:.5s;
+    overflow: hidden;
+}
+.btn a:hover::before{
+    width: 100%;
+    
+}
+
+
+
+#element{
+color: #535C91;
+}
+.image{
+    width: 350px;
+    Height:350px;
+    
+    
+    border: 6px solid #535C91;
+    border-radius: 50%;
+    margin: 55px;
+    
+  
+}
+.img:hover{
+    color: #535C91;
+    opacity: .6;
+}
+/*         about    */
+.secondsection{
+    margin: auto;
+    max-width: 80vw;
+}
+   .partition{
+    border: none;
+    height: 2px;
+    background-color: #535C91;
+    width: 100%;
+   margin: 30px;
+} 
+
+
+
+.container{
+    margin: 50px;
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+ .column1 img{
+    width: 100%;
+    border-radius: 15PX;
+    border: 4PX solid #535C91;
+ }
+ .column1{
+    font-weight: 600;
+    flex-basis: 35%;
+
+ }
+ .column2{
+    flex-basis: 60%;
+    
+ }
+ .heading1{
+    font-size: 60px;
+    font-weight: 600;
+    color: #535C91;
+ }
+ .tabtitles{
+    display: flex;
+    margin: 20px 0 40px;
+ }
+ .tab-links{
+    margin-right: 50px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    position: relative;
+    color:#535C91;
+ }
+ .tab-links::after{
+    content: '';
+    width: 0;
+    height: 3px;
+    background-color: #535C91;
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    transition: 0.5s;
+}
+.tab-links.one::after{
+    width: 50%;
+}
+.tab-contents ul li{
+    margin: 10px 0 ;
+}
+.tab-contents ul li span {
+    color:white;
+    font-weight: 500;
+    font-size: 16px;
+}
+.tab-contents{
+    display: none;
+}
+.tab-contents.onee{
+    display: block;
+}
+ 
+/*         education    */
+.container2{
+    margin: 50px;
+}
+.title{
+    font-size: 60px;
+    font-weight: 600;
+    color: #535C91;
+}
+.mainheading{
+    font-weight: 900;
+}
+.education-item{
+   margin: 50px 0px;
+
+}
+.education-item h3{
+    color: #535C91;
+    font-size: 24px;
+}
+.education-item span{
+    font-weight: 600;
+    font-size: 18px;
+    
+    
+}
+/*         contact    */
+
+.container3{
+    margin: 40px;
+}
+.container3 h3{
+     font-size: 60px;
+    font-weight: 600;
+    
+    color: #535C91;
+}
+.contact-info{
+    margin: 50px 0;
+}
+.heading3{
+    font-weight: 900;
+}
+ 
+.contact-info span{
+    color: #535C91;
+    font-weight: 500;
+}
+.info{
+    
+    width: 170px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 10vw;
+    margin-bottom: 40px;
+    
+}
+.info a{
+    position: relative;
+    display: inline-flex;
+    width: 40px;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+border: 2px solid #535C91;
+border-radius: 50%;
+    background-color: transparent;
+    font-size: 20px;
+color: #535C91;
+text-decoration: none;
+z-index: 1;
+}
+.info a::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background:#535C91;
+    z-index: -1;
+    transition: .5s;
+    overflow: hidden;
+}
+.info a:hover::before{
+
+color: #080808;
+width: 100%;
+border-radius: 50%;
+}
+.info a:hover{
+    color: #080808;
+}
+@media (max-width:452px) {
+    .container {
+        width: 100vw;
+    }
+}
